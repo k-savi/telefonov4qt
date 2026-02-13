@@ -1,1 +1,0 @@
-# telefonov4qt
